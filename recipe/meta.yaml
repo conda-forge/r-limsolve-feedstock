@@ -3,7 +3,7 @@
 
 package:
   name: r-limsolve
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8a78f7ca70c8af34f297658cded2ea925c63864dfbe7843e8a8213c2a322de6a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
